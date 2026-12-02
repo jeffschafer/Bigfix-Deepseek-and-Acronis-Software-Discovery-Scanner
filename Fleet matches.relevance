@@ -1,0 +1,6 @@
+(name of site of source analysis of property of it, id of computer of it,
+ name of computer of it, last report time of computer of it, name of property of it,
+ values whose (it starts with "\" or it as lowercase contains regex "^(/|[a-z]:|hkey_|[a-z][a-z0-9+-]*://|pkg:/)") of it)
+of (results of bes properties whose ((name of source analysis of it | "") = "DeepSeek and Acronis Product Discovery"
+ and (name of it starts with "Acronis - " or name of it starts with "DeepSeek - ")))
+whose (not error flag of it)

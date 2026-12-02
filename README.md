@@ -39,7 +39,7 @@ These are examples of products that can match the rules. A match requires visibl
 
 1. Download the [BigFix Analysis](DeepSeek%20and%20Acronis%20Product%20Discovery.bes). In the BigFix Console, choose **File → Import**, select the BES file, and choose a custom site with the intended client subscriptions.
 2. Open **Analyses → DeepSeek and Acronis Product Discovery**. Check the activation status and activate the Analysis if needed.
-3. Open **Results** and check when each computer last reported. For a positive-only fleet view, run [Fleet matches.relevance](Fleet%20matches.relevance) in a BigFix Session Relevance evaluator such as Web Reports QnA.
+3. Open **Results** and check when each computer last reported.
 
 ## Platform coverage
 
